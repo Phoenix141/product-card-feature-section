@@ -182,11 +182,6 @@ body {
 
   box-shadow: var(--shadow);
 
-  transition: transform 250ms ease;
-}
-
-.card:hover {
-  transform: translateY(-6px);
 }
 
 /* =========================
